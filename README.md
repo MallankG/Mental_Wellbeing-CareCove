@@ -2,6 +2,10 @@
 
 A small mental wellbeing web app: sign in, then track your mood, sleep, goals, exercise, nutrition and menstrual cycle from one dashboard.
 
+![The CareCove dashboard with a side menu and cards for sleep, exercise and calories](docs/images/dashboard.png)
+
+![The sleep tracker page with a live clock and alarm](docs/images/sleep-tracker.png)
+
 ## What it does
 
 | Page | What you can do |
